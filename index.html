@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>AI Emergency Voice Assistant</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<link rel="stylesheet"
+href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="hero">
+
+<h1>
+<i class="fa-solid fa-truck-medical"></i>
+<h1>
+🚑 AI Emergency Response System
+</h1>
+
+<p>
+AI-powered real-time emergency guidance
+for critical situations.
+</p>
+</h1>
+
+<p>
+AI-powered emergency guidance in critical situations.
+</p>
+
+<button class="mic-btn"
+onclick="startRecognition()">
+
+<i class="fa-solid fa-microphone"></i>
+
+Start Speaking
+
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Your Speech</h2>
+
+<p id="speech">
+Waiting for input...
+</p>
+
+</div>
+
+<div class="severity-card">
+
+<h2>Severity</h2>
+
+<div id="severity">
+🟢 LOW RISK
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>AI Guidance</h2>
+
+<div id="result">
+Response will appear here...
+</div>
+
+</div>
+
+<div class="emergency-buttons">
+
+<button>🚑 Ambulance</button>
+
+<button>👮 Police</button>
+
+<button>🔥 Fire</button>
+
+</div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
